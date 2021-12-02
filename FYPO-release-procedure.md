@@ -60,13 +60,13 @@ Edit, then quit protege.
 | % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B = rreport all problems)
 | **If ODK fails**| -|
 | git branch -D $branch	e.g. git branch -D fypo-release-2021-09-16 | and fix in protege|
-|**OR**| -|
+|**OR**| - |
 |% cd ../..| - |
 |% git status| Shows changed files|
 |% git add .  | - |
-|% git status |0-|
+|% git status | - |
 |% git commit -m 'yada release' |e.g. -m '2021-09-16 release' |
-
+|% git push origin $branch |	e.g. git push origin fypo-release-2021-09-16 (Unitil this step everything has been local directory)|
 
 
 
