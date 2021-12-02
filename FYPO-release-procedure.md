@@ -22,7 +22,7 @@ https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (ment
 
 ## uPheno Patterns
 * FYPO gdoc https://docs.google.com/document/d/1ODNkheNPWPgNeiYdQ1gRZVW3QxWdtpNMC9X9p52szpE/edit
-	note: change exists_during to RO_0002490 existence overlaps
+    * note: change exists_during to RO_0002490 existence overlaps
 * Patterns 
 * https://github.com/obophenotype/upheno/issues
 * https://github.com/obophenotype/upheno/tree/master/src/patterns (esp. dosdp-dev subdirectory)
