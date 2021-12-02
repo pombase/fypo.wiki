@@ -57,6 +57,37 @@ PATO_0001162
 
 Edit, then quit protege.
 
+* Open Protege
+* Load the ontology Open recent, or browse fypo/src/ontology/fypo-edit.obo
+
+###  Configuration
+
+* New Entities metadata (ID range for new terms) (IMPORTANT)
+
+Menu
+<Protege>
+-<Preferences>
+—<New Entities > to reference ontology need to edit each time you with ontologies.
+
+You'll have to change several of the selections. In the first set, choose
+
+- 'Specified IRI';
+- '/'
+- 'Auto-generated ID'
+
+Then in the last set, choose 'Numeric (iterative)'. Like this:
+Adding new entities (what the prefixes and ID ranges will be), 
+
+Ontology Prefix FYPO_
+(Should read start ID from ontology)
+(Start might depend on my ID range - important for GO)
+
+###  Editing
+
+##  Editing Overrview
+
+
+
 ## FYPO release,step-by-step
 
  Go to your/path/to/pombase-git/fypo/  (wherever you have run protege, issue commands:)
