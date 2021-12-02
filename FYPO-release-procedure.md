@@ -18,7 +18,7 @@
 
 ## Ontology Development Kit (ODK)
 
-# new ODK release
+### new ODK release
  % docker pull obolibrary/odkfull
  % sh run.sh make update_repo
 
