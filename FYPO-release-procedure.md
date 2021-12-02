@@ -22,7 +22,7 @@
 * docker...
 * ODK
 * Git FYPO checkout
-* > Edit this file: pombase-git/fypo/src/ontology/fypo-edit.obo
+     * Edit this file: pombase-git/fypo/src/ontology/fypo-edit.obo
 
 
 ## Ontology Development Kit (ODK)
