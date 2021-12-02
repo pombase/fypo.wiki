@@ -91,10 +91,10 @@ Edit, then quit protege.
 
 * File size warning (fypo #2718)
 
-# GO Term obsoletions
+### GO Term obsoletions
 To check external ontology term usage (useful when GO makes terms obsolete)
-	open fypo-edit.obo in Protege
-	search for term of interest
-	check "usage" tab for the searched-for term itself to see any terms that use it in logical defs
-	can also inspect any FYPO terms that happen to match the term search
+* open fypo-edit.obo in Protege
+* 	search for term of interest
+* 	check "usage" tab for the searched-for term itself to see any terms that use it in logical defs
+* 	can also inspect any FYPO terms that happen to match the term search
 
