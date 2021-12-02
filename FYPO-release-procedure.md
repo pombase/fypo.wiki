@@ -103,6 +103,10 @@ Edit, then quit protege.
 
 ## Trouble shooting
 
+* If the CI checks fail, look for "ERROR" on the output page. The most common problem (so far) has been that a term has two logical definitions. This has happened when I haven't noticed that I'm "on" the wrong term, which the sodding Protege interface makes entirely too easy to do. To fix, open in Protege and remove the wrong one (and usually paste it in for the term that was supposed to get it all along). If it passes CI checks on the first push, it'll pass subsequent steps too.
+
+* If the release fails, check the output (on screen as stdout and in a log). Often it's nothing to do with FYPO, but instead due to connecting to reach an external ontology -- e.g. this message:
+
 * File size warning (fypo #2718)
 
 ### GO Term obsoletions
