@@ -43,6 +43,7 @@ Edit, then quit protege.
 
 | Command  | Notes |
 | ------------- | ------------- |
+|  ** Wherever you run protege** | -  |
 |  % git pull | -  |
 |  % cd src/ontology | -  |
 |  % sh run.sh make synonyms -B  | adds synonyms from .tsv file  |
@@ -72,7 +73,9 @@ Edit, then quit protege.
 |Click "Create pull request" | (button under text box) Wait for CI checks to pass|
 |Click "Squash & merge", then "Confirm squash & merge" | Wait for CI checks to pass|
 | Click "Delete branch"| - |
-
+|**Return to your command line (server)**| - |
+|% git checkout master | - |
+|% git branch -D $branch | e.g. git branch -D fypo-release-2021-09-16 |
 
 
 ## Trouble shooting
