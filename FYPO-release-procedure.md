@@ -9,6 +9,18 @@
 *   http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/
 *   http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/fhkbtutorial/
 
+##Go through https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (mentally s/Travis/GitHub Actions/g); it's got lots of useful info. Some notes on each section:
+* ID ranges: only have to do this once the file is in the src/ontology/ subdirectory
+* Imports: same holds for any external ontology (used is logical defs); also can add terms & rerun import for any one ontology at a time, e.g. ./run.sh make imports/go_import.owl
+* Design patterns: as of this doc'n (4th quarter 2021), you can ignore this section. Medium term, confer with Nico (and others in uPheno?) on patterns (see below).
+* Release manager notes: The heading isn't that accurate a description of the content, and it partially overlaps "Making a new release" below, but it's basically accurate. Also see the step-by-step commands below.
+* Travis Continuous Integration System: This is out of date. It all uses GitHub Actions now, and is all set up to run when it should.
+* FYPO synonyms pipeline: If you're adding a lot of synonyms, whether to new or existing terms, you really will want to use this. The description is fine.
+* Making a new release: As noted, partially overlaps with "Release manager notes" above. Otherwise, accurate & useful. Also see the step-by-step commands I've included.
+
+
+
+
 ## uPheno Patterns
 * FYPO gdoc https://docs.google.com/document/d/1ODNkheNPWPgNeiYdQ1gRZVW3QxWdtpNMC9X9p52szpE/edit
 * Patterns 
