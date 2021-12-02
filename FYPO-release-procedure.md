@@ -82,10 +82,31 @@ Ontology Prefix FYPO_
 (Should read start ID from ontology)
 (Start might depend on my ID range - important for GO)
 
-###  Editing
+##  Editing 
 
-##  Editing Overrview
+###  Editing Overview
 
+[Entities]
+- [Classes]
+At right hand side is a [Asserted /  inferred]  toggle control 
+Inferred are the logical connections made by the reasoner
+
+Owl thing (overview)
+- owl nothing ‘logic problems’ (dodgy things from the reasoner)
+- obsoletes greyed out
+-  external ontologies
+- phenotype (high levels)
+
+###  Basic Editing 
+
+Editing an existing term
+* Search by ID to locate parent [Double click]
+* Mouse over term in Hierarchy
+* [Annotations] of the ontology term (ontology term name/ID/ text def/corss refs/synonys/
+* Can have cross references directly on the term, or on other annotations on the term
+* Every annotation type has a set of controls (eye=edit/ @=annotations) 
+* +add annotation and select annotations from a list (most are not relevant, all options are shown for everything)
+* (SUGGEST SETTING SCOPE TO SHOW RELEVANT ONES)
 
 
 ## FYPO release,step-by-step
