@@ -59,7 +59,7 @@ Edit, then quit protege.
 |% cd src/ontology |
 | % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B = rreport all problems)
 | **If ODK fails**| -|
-| git branch -D $branch	e.g. git branch -D fypo-release-2021-09-16 | and fix in protege|
+| git branch -D $branch	 | (e.g. git branch -D fypo-release-2021-09-16) and fix in protege|
 |**OR**| - |
 |% cd ../..| - |
 |% git status| Shows changed files|
