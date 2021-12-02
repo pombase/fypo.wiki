@@ -28,6 +28,13 @@ https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (ment
 * https://github.com/obophenotype/upheno/tree/master/src/patterns (esp. dosdp-dev subdirectory)
 * Also see the upheno.txt document
 
+* Example pattern 
+PATO_0001162
+ and (GOREL_0000001 some GO_0072690)
+ and (inheres_in some GO_0034613)
+ and (towards some GO_0031902)
+ and (qualifier some PATO_0000460)
+
 ## Requirements and pre-startup configuration [placeholder]
 
 * join phenotype-ontologies slack
