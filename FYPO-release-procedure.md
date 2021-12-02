@@ -54,8 +54,8 @@ Edit, then quit protege.
 | **LOG ONTO OLIVER1** | - |
 | git pull| - |
 |% cd ../.. | Back to root (not necessary) | 
-|% git checkout -b [fypo-release-yyyy-mm-1dd]	| CREATES A BRANCH |
-|% git [branch] | THE BRANCH IS A TEMPORARY SCRATCH SPACE WHILE ODK IS DOING ITS STUFF |
+|% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch |
+|% git [branch] |  The branch is a temporary scratch space |
 |% cd src/ontology |
 | % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B = rreport all problems)
 | **If ODK fails**| -|
