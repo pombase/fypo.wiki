@@ -130,12 +130,14 @@ but 'increased occurrence' goes
 in place of 'quality'; it's not a "modifier" as in "'has modifier' some
 abnormal", e.g.
 
+```
 'has part' some
     ('decreased occurrence'
      and ('characteristic of' some
         ('histone H2A phosphorylation'
          and ('happens during' some 'single-celled organism vegetative
 growth phase'))))
+```
 
 
 ## FYPO release,step-by-step
