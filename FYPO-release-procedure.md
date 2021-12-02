@@ -54,7 +54,7 @@ Edit, then quit protege.
 | % git push origin master | wait for CI checks (can see in GitHub under actions All the above edits were done in the 'edit file' terms are visible but not useable. This is a 'branch'|
 | **LOG ONTO OLIVER1** | - |
 | git pull| - |
-|% cd ../.. | Back to root (not necessary) | 
+|% cd ../.. | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
 |% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch |
 |% git [branch] |  The branch is a temporary scratch space |
 |% cd src/ontology |
