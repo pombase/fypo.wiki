@@ -48,8 +48,8 @@ Edit, then quit protege.
 |  % sh run.sh make synonyms -B  | adds synonyms from .tsv file  |
 |  % sh run.sh make fix_quality_issue -B | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
 | % sh run.sh make clear_obsoletes -B | only if anything has just gone obsolete|
-|  git add fypo-edit.obo | - |
-|% git commit -m 'commit message' fypo-edit.obo | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
+| %  git add fypo-edit.obo | - |
+| % git commit -m 'commit message' fypo-edit.obo | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
 | % git push origin master | wait for CI checks (can see in GitHub under actions All the above edits were done in the 'edit file' terms are visible but not useable. This is a 'branch'|
 | **LOG ONTO OLIVER1** | - |
 | git pull| - |
