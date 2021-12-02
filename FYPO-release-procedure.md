@@ -43,7 +43,7 @@ Edit, then quit protege.
 
 | Command  | Notes |
 | ------------- | ------------- |
-|  ** Wherever you run protege** | -  |
+|  **Wherever you run protege** | -  |
 |  % git pull | -  |
 |  % cd src/ontology | -  |
 |  % sh run.sh make synonyms -B  | adds synonyms from .tsv file  |
