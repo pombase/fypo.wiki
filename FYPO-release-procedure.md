@@ -1,5 +1,5 @@
 
-= Protege  and owl tutorials =
+=Protege  and owl tutorials=
 http://wiki.geneontology.org/index.php/Category:Editor_Guide_2018
 
 2020-04-09 Nico protege tutorial
