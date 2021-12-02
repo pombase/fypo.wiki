@@ -9,7 +9,8 @@
 *   http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/
 *   http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/fhkbtutorial/
 
-## Go through https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (mentally s/Travis/GitHub Actions/g); it's got lots of useful info. Some notes on each section:
+## FYPO README
+https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (mentally s/Travis/GitHub Actions/g); it's got lots of useful info. Some notes on each section:
 * ID ranges: only have to do this once the file is in the src/ontology/ subdirectory
 * Imports: same holds for any external ontology (used is logical defs); also can add terms & rerun import for any one ontology at a time, e.g. ./run.sh make imports/go_import.owl
 * Design patterns: as of this doc'n (4th quarter 2021), you can ignore this section. Medium term, confer with Nico (and others in uPheno?) on patterns (see below).
