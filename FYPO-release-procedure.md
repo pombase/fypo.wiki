@@ -29,6 +29,8 @@
 |  % cd src/ontology | -  |
 |  % sh run.sh make synonyms -B  | adds synonyms from .tsv file  |
 |  % sh run.sh make fix_quality_issue -B | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
-
+| % sh run.sh make clear_obsoletes -B | only if anything has just gone obsolete|
+|  git add fypo-edit.obo | - |
+|% git commit -m 'commit message' fypo-edit.obo | - |
 
 
