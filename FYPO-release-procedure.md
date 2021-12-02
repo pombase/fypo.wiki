@@ -98,3 +98,11 @@ To check external ontology term usage (useful when GO makes terms obsolete)
 * 	check "usage" tab for the searched-for term itself to see any terms that use it in logical defs
 * 	can also inspect any FYPO terms that happen to match the term search
 
+### Creating logical definitions
+ODK imports the "release" versions ofontologies, i.e. for GO it doesn't use the "snapshot" version. 
+That means sometimes you have to wait to be able to add a logical definition, if it uses a new GO term.
+
+
+
+
+
