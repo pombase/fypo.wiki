@@ -1,5 +1,5 @@
 
-##Protege  and owl tutorials
+## Protege  and owl tutorials
 http://wiki.geneontology.org/index.php/Category:Editor_Guide_2018
 
 2020-04-09 Nico protege tutorial
@@ -8,20 +8,20 @@ Classic OWL tutorials
   http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/protg-owl-tutorial/
   http://owl.cs.manchester.ac.uk/publications/talks-and-tutorials/fhkbtutorial/
 
-##uPheno Patterns
+## uPheno Patterns
  FYPO gdoc https://docs.google.com/document/d/1ODNkheNPWPgNeiYdQ1gRZVW3QxWdtpNMC9X9p52szpE/edit
 Patterns 
 https://github.com/obophenotype/upheno/issues
 https://github.com/obophenotype/upheno/tree/master/src/patterns (esp. dosdp-dev subdirectory)
 Also see the upheno.txt document
 
-##Ontology Development Kit (ODK)
+## Ontology Development Kit (ODK)
 
-##new ODK release
+## new ODK release
  % docker pull obolibrary/odkfull
  % sh run.sh make update_repo
 
-##FYPO release,step-by-step
+## FYPO release,step-by-step
 
 | Command  | Notes |
 | ------------- | ------------- |
