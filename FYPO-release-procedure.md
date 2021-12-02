@@ -67,6 +67,11 @@ Edit, then quit protege.
 |% git status | - |
 |% git commit -m 'yada release' |e.g. -m '2021-09-16 release' |
 |% git push origin $branch |	e.g. git push origin fypo-release-2021-09-16 (Unitil this step everything has been local directory)|
+|**Go to https://github.com/pombase/fypo/pulls**  |there should be a message "$branch had recent pushes" |
+|Click "Compare & pull request" | Comments optional|
+|Click "Create pull request" | (button under text box) Wait for CI checks to pass|
+|Click "Squash & merge", then "Confirm squash & merge" | Wait for CI checks to pass|
+| Click "Delete branch"| - |
 
 
 
