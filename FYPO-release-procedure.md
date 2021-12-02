@@ -20,10 +20,9 @@ https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (ment
 * Making a new release: As noted, partially overlaps with "Release manager notes" above. Otherwise, accurate & useful. Also see the step-by-step commands I've included.
 
 
-
-
 ## uPheno Patterns
 * FYPO gdoc https://docs.google.com/document/d/1ODNkheNPWPgNeiYdQ1gRZVW3QxWdtpNMC9X9p52szpE/edit
+	note: change exists_during to RO_0002490 existence overlaps
 * Patterns 
 * https://github.com/obophenotype/upheno/issues
 * https://github.com/obophenotype/upheno/tree/master/src/patterns (esp. dosdp-dev subdirectory)
@@ -32,6 +31,8 @@ https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (ment
 ## Requirements and pre-startup configuration [placeholder]
 
 * join phenotype-ontologies slack
+     * Invite to join the obo-community workspace (slack) here: https://join.slack.com/t/obo-communitygroup/shared_invite/zt-i0cim9vk-yUxCjyPRpsXjiMAjwiBzMg
+     * and for http://anatomy-and-cell-onto.slack.com/ invite is https://join.slack.com/t/anatomy-and-cell-onto/shared_invite/zt-h8mtt4s3-d4gymfzyflYJUE_K_IGnpw
 * docker...
 * Make ssh key and tell GitHub about it
 * ODK
