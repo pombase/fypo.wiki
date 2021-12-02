@@ -20,8 +20,9 @@
 
 * join phenotype-ontologies slack
 * docker...
+* Make ssh key and tell GitHub about it
 * ODK
-* Git FYPO checkout
+* git clone git@github.com:pombase/fypo.git 
      * Edit this file: pombase-git/fypo/src/ontology/fypo-edit.obo
 
 
@@ -37,7 +38,7 @@ Edit, then quit protege.
 
 ## FYPO release,step-by-step
 
- Go to your/path/to/pombase-git/fypo/ and issue commands:
+ Go to your/path/to/pombase-git/fypo/  (wherever you have run protege, issue commands:)
 
 
 | Command  | Notes |
@@ -49,5 +50,28 @@ Edit, then quit protege.
 | % sh run.sh make clear_obsoletes -B | only if anything has just gone obsolete|
 |  git add fypo-edit.obo | - |
 |% git commit -m 'commit message' fypo-edit.obo | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
+| % git push origin master | wait for CI checks (can see in GitHub under actions All the above edits were done in the 'edit file' terms are visible but not useable. This is a 'branch'|
+| LOG ONTO OLIVER1 | - |
+| git pull| - |
+|% cd ../.. | Back to root (not necessary) | 
+|% git checkout -b [fypo-release-yyyy-mm-1dd]	| CREATES A BRANCH |
+|% git [branch] | THE BRANCH IS A TEMPORARY SCRATCH SPACE WHILE ODK IS DOING ITS STUFF |
+|% cd src/ontology |
+| % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B = rreport all problems)
+| If ODK fails| -|
+| git branch -D $branch	e.g. git branch -D fypo-release-2021-09-16 | and fix in protege|
+|OR| -|
+|% cd ../..| - |
+|% git status| Shows changed files|
+|% git add .  | - |
+|% git status |0-|
+|% git commit -m 'yada release' |e.g. -m '2021-09-16 release' |
+
+
+
+
+## Trouble shooting
+
+* File size warning (fypo #2718)
 
 
