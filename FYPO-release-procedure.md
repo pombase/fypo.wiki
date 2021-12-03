@@ -66,8 +66,8 @@ Edit, then quit protege.
 
 Menu
 * [Protege]
-** [Preferences]
-*** [New Entities] to reference ontology need to edit each time you with ontologies.
+* * [Preferences]
+* * * [New Entities] to reference ontology need to edit each time you with ontologies.
 
 In the first set of selections, choose
 
