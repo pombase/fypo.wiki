@@ -62,12 +62,12 @@ Edit, then quit protege.
 
 ###  Configuration
 
-* New Entities metadata (ID range for new terms) (IMPORTANT)
+* New Entities metadata (ID range for new terms) (IMPORTANT to reference ontology need to edit each time you switch ontologies.)
 
 Menu
 * [Protege]
 * * [Preferences]
-* * * [New Entities] to reference ontology need to edit each time you with ontologies.
+* * * [New Entities] 
 
 In the first set of selections, choose
 
