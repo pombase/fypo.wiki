@@ -66,8 +66,8 @@ Edit, then quit protege.
 
 Menu
 * [Protege]
-* * [Preferences]
-* * * [New Entities] 
+   * [Preferences]
+      * [New Entities] 
 
 In the first set of selections, choose
 
