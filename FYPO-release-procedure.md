@@ -65,17 +65,18 @@ Edit, then quit protege.
 * New Entities metadata (ID range for new terms) (IMPORTANT)
 
 Menu
-<Protege>
--<Preferences>
-—<New Entities > to reference ontology need to edit each time you with ontologies.
+[Protege]
+ * [Preferences]
+ * * [New Entities] to reference ontology need to edit each time you with ontologies.
 
-You'll have to change several of the selections. In the first set, choose
+In the first set of selections, choose
 
 - 'Specified IRI';
 - '/'
 - 'Auto-generated ID'
 
-Then in the last set, choose 'Numeric (iterative)'. Like this:
+Then in the last set of selections, choose 'Numeric (iterative)'. 
+Like this:
 Adding new entities (what the prefixes and ID ranges will be), 
 
 Ontology Prefix FYPO_
