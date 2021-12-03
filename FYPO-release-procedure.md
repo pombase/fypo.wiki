@@ -160,7 +160,7 @@ growth phase'))))
 | **LOG ONTO OLIVER1** | - |
 | % cd your/path/to/pombase-git/fypo/ | - |
 | % git pull| - |
-|% cd ../.. | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
+|% ~cd ../..~ | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
 |% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch |
 |% git [branch] |  The branch is a temporary scratch space |
 |% cd src/ontology |
@@ -192,7 +192,7 @@ growth phase'))))
 
 
 
-## Trouble shooting
+## Troubleshooting
 
 ### CI check failure
 * If the CI checks fail, look for "ERROR" on the output page. The most common problem (so far) has been that a term has two logical definitions. This has happened when I haven't noticed that I'm "on" the wrong term, which the sodding Protege interface makes entirely too easy to do. To fix, open in Protege and remove the wrong one (and usually paste it in for the term that was supposed to get it all along). If it passes CI checks on the first push, it'll pass subsequent steps too.
@@ -210,8 +210,8 @@ To check external ontology term usage (useful when GO makes terms obsolete)
 * 	can also inspect any FYPO terms that happen to match the term search
 
 ### Creating logical definitions
-ODK imports the "release" versions ofontologies, i.e. for GO it doesn't use the "snapshot" version. 
-That means sometimes you have to wait to be able to add a logical definition, if it uses a new GO term.
+ODK imports the "release" versions of ontologies, i.e. for GO it doesn't use the "snapshot" version. 
+That means sometimes you have to wait to be able to add a logical definition if it uses a new GO term.
 
 
 
