@@ -88,7 +88,7 @@ Ontology Prefix FYPO_
 ###  Editing Overview
 
 * [Entities]
-   * - [Classes]
+   - [Classes]
 * At right hand side is a [Asserted /  inferred]  toggle control 
 * Inferred are the logical connections made by the reasoner
 
