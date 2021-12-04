@@ -161,10 +161,10 @@ growth phase'))))
 | % cd your/path/to/pombase-git/fypo/ | - |
 | % git pull| - |
 |% ~cd ../..~ | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
-|% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch |
-|% git [branch] |  The branch is a temporary scratch space |
+|% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch (temporary scratch space)|
+|% git branch |  Reports current branch  |
 |% cd src/ontology |
-| % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B = rreport all problems)
+| % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B =report all problems)
 | **If ODK fails**| -|
 | git branch -D $branch	 | (e.g. git branch -D fypo-release-2021-09-16) and fix in protege|
 |**OR**| - |
