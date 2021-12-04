@@ -53,12 +53,10 @@ PATO_0001162
  % docker pull obolibrary/odkfull
  % sh run.sh make update_repo
 
-## FYPO editing [placeholder]
+## FYPO editing in Protege
 
-Edit, then quit protege.
 
-* Open Protege
-* Load the ontology Open recent, or browse fypo/src/ontology/fypo-edit.obo
+* Load the ontology [Open recent, or browse fypo/src/ontology/fypo-edit.obo]
 
 ###  Configuration
 
