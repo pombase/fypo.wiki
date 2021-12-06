@@ -69,7 +69,7 @@ Menu
 
 In the first set of selections, choose
 
-- 'Specified IRI';
+- 'Specified IRI': http://purl.obolibrary.org/obo/
 - '/'
 - 'Auto-generated ID'
 
