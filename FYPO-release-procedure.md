@@ -200,6 +200,9 @@ growth phase'))))
 
 * File size warning (fypo #2718)
 
+*   To undo a local change (displayed when you run "git status"):
+    git restore some_file_that_has_been_changed
+
 ### GO Term obsoletions
 To check external ontology term usage (useful when GO makes terms obsolete)
 * open fypo-edit.obo in Protege
