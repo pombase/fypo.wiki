@@ -193,6 +193,8 @@ growth phase'))))
 | Click "Publish release"  |(button near the bottom)|
 |**Return to your command line (server)**| - |
 |% git pull|
+|**Return to your command line (local)**| - |
+|% git pull|
 
 
 
