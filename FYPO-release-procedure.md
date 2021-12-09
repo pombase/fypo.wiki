@@ -196,9 +196,15 @@ growth phase'))))
 |**Return to your command line (local)**| - |
 |% git pull|
 
-
-
 ## Troubleshooting
+
+### Viewing CI checks (if a push request fails)
+* GitHub actions - go to https://github.com/pombase/fypo/actions, 
+* pick a workflow run, click on the TEXT NEXT TO THE little box with the x or tick (usually says "ontology_qc") (there will pe 3 links per run but all should be the same)
+* expand "Run ontology QC checks".
+NOTE THAT THIS ONLY SHOWS 5 WRNINGS>
+You can see them all in src/reports
+ 
 
 ### CI check failure
 * If the CI checks fail, look for "ERROR" on the output page. The most common problem (so far) has been that a term has two logical definitions. This has happened when I haven't noticed that I'm "on" the wrong term, which the sodding Protege interface makes entirely too easy to do. To fix, open in Protege and remove the wrong one (and usually paste it in for the term that was supposed to get it all along). If it passes CI checks on the first push, it'll pass subsequent steps too.
