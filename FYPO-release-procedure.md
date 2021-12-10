@@ -27,6 +27,7 @@ https://github.com/pombase/fypo/blob/master/src/ontology/README-editors.md (ment
 * https://github.com/obophenotype/upheno/issues
 * https://github.com/obophenotype/upheno/tree/master/src/patterns (esp. dosdp-dev subdirectory)
 * Also see the upheno.txt document
+(there is a collection of patterns in uPHENO)
 
 * Example pattern 
 PATO_0001162
