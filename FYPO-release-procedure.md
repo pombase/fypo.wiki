@@ -161,7 +161,7 @@ growth phase'))))
 | % sh run.sh make clear_obsoletes -B | only if anything has just gone obsolete|
 | %  git add fypo-edit.obo | - |
 | % git commit -m 'commit message' fypo-edit.obo | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
-| % git push origin master | wait for CI checks (can see in GitHub under actions All the above edits were done in the 'edit file' terms are visible but not useable. This is a 'branch'|
+| % git push origin master | wait for CI checks (can see in GitHub under "Actions" All the above edits were done in the 'edit file' terms are visible but not useable. This is a 'branch' (When CI checks are running a small brown dot is visible) origin=GitHub master=default main branch|
 | **LOG ONTO OLIVER1** | - |
 | % cd your/path/to/pombase-git/fypo/ | - |
 | % git pull| - |
@@ -243,6 +243,10 @@ To check external ontology term usage (useful when GO makes terms obsolete)
 ODK imports the "release" versions of ontologies, i.e. for GO it doesn't use the "snapshot" version. 
 That means sometimes you have to wait to be able to add a logical definition if it uses a new GO term.
 
+### If an external ontology is out of date
+sh run.sh make refresh-pato
+git commit  (will commit all files git knows about)
+git push
 
 
 
