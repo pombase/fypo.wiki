@@ -221,6 +221,17 @@ You can see them all in src/reports
 * If you have no local changes then you can switch to the master branch
 with "git checkout master" (context, this  was from Kim )
 
+* merge conflict on Oliver zero 
+
+1. Look for conflict markers <<<<<< and correct the local file
+Select the correct part and delete everything else including the markers 
+% git add $filename
+% git commit
+2. Conflicts that can't be fixed:
+git reset --hard origin/master
+Restart release with a new branch name
+
+
 ### GO Term obsoletions
 To check external ontology term usage (useful when GO makes terms obsolete)
 * open fypo-edit.obo in Protege
