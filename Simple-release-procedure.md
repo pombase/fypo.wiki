@@ -21,6 +21,7 @@
 
 - if there's an error, go back to first step - edit in Protégé
 - make a release:
+
 | **Go to https://github.com/pombase/fypo/releases/new** | - |
 | Code -> Releases (right-hand panel) -> "Draft a new release" (button on right, near top) | - |
 |Click "Choose a tag", type vyyyy-mm-dd click "Create new tag" (appears below the text box) | - |
