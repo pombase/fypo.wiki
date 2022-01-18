@@ -19,9 +19,10 @@
 | ------------- | ------------- |
 | % `git add .` | - |
 | % `git commit -m 'commit message'` | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
-| % `git push origin master` | wait for CI checks (can see in GitHub under "Actions") |
+| % `git push origin master` | Push changes to GitHub |
 
-- if there's an error, go back to first step - edit in Protégé
+- wait for CI checks (can see in GitHub under "Actions") 
+  - if there's an error, go back to first step - edit in Protégé
 - make a release:
 
 | Command  | Notes |
