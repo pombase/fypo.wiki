@@ -11,6 +11,7 @@
 |  % `sh run.sh make fix_quality_issue -B` | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
 | % `sh run.sh make clear_obsoletes -B` | only if anything has just gone obsolete |
 | % `sh run.sh make prepare_release -B	`| runs release (takes a while) (minus B =report all problems) |
+| % `cd ../..` | go back to the `pombase-fypo` directory |
 
 - if there's an error, go back to first step - edit in Protégé
 
