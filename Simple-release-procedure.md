@@ -29,12 +29,12 @@
   - if there's an error, go back to first step - edit in Protégé
 - make a release:
 
-| Command  | Notes |
+| Action  | Notes |
 | ------------- | ------------- |
 | **Go to https://github.com/pombase/fypo/releases/new** | - |
 | Code -> Releases (right-hand panel) -> "Draft a new release" (button on right, near top) | - |
 |Click "Choose a tag", type vyyyy-mm-dd click "Create new tag" (appears below the text box) | - |
 |Add: Release title | (comments optional) |
 | Click "Publish release"  |(button near the bottom)|
-|**Return to your command line (server)**| - |
+|**Return to your command line on server**| - |
 |% git pull|
