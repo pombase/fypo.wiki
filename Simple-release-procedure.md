@@ -1,8 +1,7 @@
 - do editing on laptop in Protégé
 - `scp src/ontology/fypo-edit.obo curation.pombase.org:pombase-fypo/src/ontology/
-
 - change to server
-- run Git and ODK commands:
+- run ODK commands:
 
 | Command  | Notes |
 | ------------- | ------------- |
@@ -10,7 +9,7 @@
 |  % `cd src/ontology` | -  |
 |  % `sh run.sh make synonyms -B` | adds synonyms from .tsv file  |
 |  % `sh run.sh make fix_quality_issue -B` | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
-| % `sh run.sh make clear_obsoletes -B` | only if anything has just gone obsolete|
+| % `sh run.sh make clear_obsoletes -B` | only if anything has just gone obsolete |
 | % `sh run.sh make prepare_release -B	`| runs release (takes a while) (minus B =report all problems) |
 
 - if there's an error, go back to first step - edit in Protégé
@@ -32,6 +31,4 @@
 |Add: Release title | (comments optional) |
 | Click "Publish release"  |(button near the bottom)|
 |**Return to your command line (server)**| - |
-|% git pull|
-|**Return to your command line (local)**| - |
 |% git pull|
