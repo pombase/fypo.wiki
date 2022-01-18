@@ -1,13 +1,13 @@
 - do editing on laptop in Protégé
 
-| Command  | Notes |
+| Command (on laptop)  | Notes |
 | ------------- | ------------- |
 |  % `scp src/ontology/fypo-edit.obo curation.pombase.org:pombase-fypo/src/ontology/` | copy to server  |
 
 - change to server
 - run ODK commands:
 
-| Command  | Notes |
+| Command (on server)  | Notes |
 | ------------- | ------------- |
 |  % `git pull` | -  |
 |  % `cd src/ontology` | -  |
@@ -19,7 +19,7 @@
 
 - if there's an error, go back to first step - edit in Protégé
 
-| Command  | Notes |
+| Command (on server) | Notes |
 | ------------- | ------------- |
 | % `git add .` | - |
 | % `git commit -m 'commit message'` | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
