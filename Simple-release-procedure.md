@@ -1,5 +1,9 @@
 - do editing on laptop in Protégé
-- `scp src/ontology/fypo-edit.obo curation.pombase.org:pombase-fypo/src/ontology/
+
+| Command  | Notes |
+| ------------- | ------------- |
+|  % `scp src/ontology/fypo-edit.obo curation.pombase.org:pombase-fypo/src/ontology/ | copy to server  |
+
 - change to server
 - run ODK commands:
 
