@@ -5,7 +5,7 @@
 |  % `scp src/ontology/fypo-edit.obo curation.pombase.org:pombase-fypo/src/ontology/` | copy to server  |
 
 - change to server
-- run ODK commands:
+- run ODK commands in the `pombase-fypo` directory on `curation.pombase.org`/`oliver1`:
 
 | Command (on server)  | Notes |
 | ------------- | ------------- |
@@ -33,8 +33,8 @@
 | ------------- | ------------- |
 | **Go to https://github.com/pombase/fypo/releases/new** | - |
 | Code -> Releases (right-hand panel) -> "Draft a new release" (button on right, near top) | - |
-|Click "Choose a tag", type vyyyy-mm-dd click "Create new tag" (appears below the text box) | - |
-|Add: Release title | (comments optional) |
+| Click "Choose a tag", type vyyyy-mm-dd click "Create new tag" (appears below the text box) | - |
+| Add: Release title | (comments optional) |
 | Click "Publish release"  |(button near the bottom)|
-|**Return to your command line on server**| - |
-|% git pull|
+| **Return to your command line on server**| - |
+| % `git pull`|   |
