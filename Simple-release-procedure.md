@@ -2,7 +2,7 @@
 
 | Command (on laptop)  | Notes |
 | ------------- | ------------- |
-|  % `scp src/ontology/fypo-edit.obo curation.pombase.org:pombase-fypo/src/ontology/` | copy to server  |
+|  % `scp src/ontology/fypo-edit.obo curation.pombase.org:pombase-fypo/src/ontology/` | copy changes to server  |
 
 - change to server
 - run ODK commands in the `pombase-fypo` directory on `curation.pombase.org`/`oliver1`:
