@@ -54,6 +54,31 @@ PATO_0001162
  % docker pull obolibrary/odkfull
  % sh run.sh make update_repo
 
+## PRE- FYPO editing in Protege (to add external ontology terms required for logical definitions)
+
+Locally or from curation.pombase.org
+
+cd pombase-fypo/src/ontology
+Edit chebi_terms.txt (or other txt file to add IDs)
+git add chebi_terms.txt
+git commit -m 'chebi IDs'
+git status
+git push 
+
+Go to  curation.pombase.org
+git status
+git pull
+cd src/ontology
+sh run.sh make imports/chebi_import.owl
+
+This script changes imports/chebi_import.owl
+
+git add imports/chebi_import.owl
+git commit -m 'chebi owl update'
+git push
+
+Back to Mac book c-line
+Git pull
 ## FYPO editing in Protege
 
 
