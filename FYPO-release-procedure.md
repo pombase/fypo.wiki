@@ -56,6 +56,7 @@ PATO_0001162
 
 ## PRE- FYPO editing in Protege (to add external ontology terms required for logical definitions)
 
+
 Locally or from curation.pombase.org
 
 cd pombase-fypo/src/ontology
@@ -282,6 +283,19 @@ git branch
 git checkout master
 git reset --hard master
 git status
+
+###  git restore (???)
+
+git diff
+git status
+git restore src/ontology/fypo-edit.obo
+git status
+grep FYPO:0007009 src/ontology/fypo-edit.obo (check)
+git checkout master
+git pull
+tail fyeco.obo 
+
+
 
 ###  random git commands
 
