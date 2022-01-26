@@ -273,6 +273,10 @@ sh run.sh make refresh-pato
 git commit  (will commit all files git knows about)
 git push
 
-
-
+###  hard reset
+If you have no local changes then you can switch to the master branch with "git checkout master"
+git branch
+git checkout master
+git reset --hard master
+git status
 
