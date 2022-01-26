@@ -283,3 +283,6 @@ git checkout master
 git reset --hard master
 git status
 
+###  random git commands
+
+git log  (to access commit statements)
