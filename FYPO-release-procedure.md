@@ -79,14 +79,17 @@ git push
 
 Back to Mac book c-line
 Git pull
-## FYPO editing in Protege
 
+## FYPO editing in Protege
 
 * Load the ontology [Open recent, or browse fypo/src/ontology/fypo-edit.obo]
 
 ###  Configuration
 
 * New Entities metadata (ID range for new terms) (IMPORTANT to reference ontology need to edit each time you switch ontologies.)
+
+Instructions to switch ontologies:
+https://oboacademy.github.io/obook/howto/switching_ontologies/
 
 Menu
 * [Protege]
