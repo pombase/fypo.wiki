@@ -195,7 +195,7 @@ growth phase'))))
 | % cd your/path/to/pombase-git/fypo/ | - |
 | % git pull| - |
 |% ~cd ../..~ | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
-|% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch (temporary scratch space)|
+|% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch (creates and switches to temporary scratch space)|
 |% git branch |  Reports current branch  |
 |% cd src/ontology |
 | % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B =report all problems)
@@ -214,7 +214,7 @@ growth phase'))))
 |Click "Squash & merge", then "Confirm squash & merge" | Wait for CI checks to pass|
 | Click "Delete branch"| - |
 |**Return to your command line (server)**| - |
-|% git checkout master | - |
+|% git checkout master | switch to master branch |
 |% git branch -D $branch | e.g. git branch -D fypo-release-2021-09-16 |
 | **Go to https://github.com/pombase/fypo/releases/new** | - |
 | Code -> Releases (right-hand panel) -> "Draft a new release" (button on right, near top) | - |
@@ -278,7 +278,7 @@ git commit  (will commit all files git knows about)
 git push
 
 ###  hard reset
-If you have no local changes then you can switch to the master branch with "git checkout master"
+If you have no local changes then you can switch to the master branch with "git checkout master" (switch to master branch)
 git branch
 git checkout master
 git reset --hard master
