@@ -59,18 +59,18 @@ PATO_0001162
 
 Locally or from curation.pombase.org
 
-'cd pombase-fypo/src/ontology/imports
-Edit chebi_terms.txt (or other txt file to add IDs)
-git add chebi_terms.txt
-git commit -m 'chebi IDs'
-git status
-git push 
+* cd pombase-fypo/src/ontology/imports
+* Edit chebi_terms.txt (or other txt file to add IDs)
+* git add chebi_terms.txt
+* git commit -m 'chebi IDs'
+* git status
+* git push 
 
-Go to  curation.pombase.org
-git status
-git pull
-cd src/ontology
-sh run.sh make imports/chebi_import.owl'
+* Go to  curation.pombase.org
+* git status
+* git pull
+* cd src/ontology
+* sh run.sh make imports/chebi_import.owl
 
 This script changes imports/chebi_import.owl
 
