@@ -112,11 +112,6 @@ Ontology Prefix FYPO_
 (Start might depend on my ID range - important for GO)
 
 
-
-
-
-
-
 ##  Editing 
 
 ###  Editing Overview
@@ -183,48 +178,66 @@ growth phase'))))
 | Command  | Notes |
 | ------------- | ------------- |
 |  **Wherever you run protege** | -  |
+|  cd pombase-fypo/
 |  % git pull | -  |
-|  % cd src/ontology | -  |
-|  % sh run.sh make synonyms -B  | adds synonyms from .tsv file  |
-|  % sh run.sh make fix_quality_issue -B | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
-| % sh run.sh make clear_obsoletes -B | only if anything has just gone obsolete|
-| %  git add fypo-edit.obo | - |
+|  % git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch (creates and switches to temporary scratch space for editing and releasing)|
+|  % git branch |  Reports current branch  |
+
+| Make edits in protege |
+| % cd src/ontology | -  |
+| % git add fypo-edit.obo | - |
 | % git commit -m 'commit message' fypo-edit.obo | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
-| % git push origin master | wait for CI checks (can see in GitHub under "Actions" All the above edits were done in the 'edit file' terms are visible but not useable. This is a 'branch' (When CI checks are running a small brown dot is visible) origin=GitHub master=default main branch|
-| **LOG ONTO OLIVER1** | - |
-| % cd your/path/to/pombase-git/fypo/ | - |
-| % git pull| - |
-|% ~cd ../..~ | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
-|% git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch (creates and switches to temporary scratch space)|
-|% git branch |  Reports current branch  |
-|% cd src/ontology |
-| % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B =report all problems)
+
+| % sh run.sh make synonyms -B  | adds synonyms from .tsv file  |
+| % sh run.sh make fix_quality_issue -B | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
+| % sh run.sh make clear_obsoletes -B | only if anything has just gone obsolete|
+
+|  % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B =report all problems)
+
 | **If ODK fails**| -|
-| git branch -D $branch	 | (e.g. git branch -D fypo-release-2021-09-16) and fix in protege|
+Fix problems in protege and re run
+
 |**OR**| - |
 |% cd ../..| - |
 |% git status| Shows changed files|
 |% git add .  | - |
 |% git status | - |
 |% git commit -m 'yada release' |e.g. -m '2021-09-16 release' |
-|% git push origin $branch |	e.g. git push origin fypo-release-2021-09-16 (Unitil this step everything has been local directory)|
+|% git push origin $branch | e.g. git push origin fypo-release-2021-09-16 (Until this step everything has been local directory ) wait for CI checks (can see in GitHub under "Actions" All the above edits were done in the 'edit file' terms are visible but not useable. This is a 'branch' (When CI checks are running a small brown dot is visible) origin=GitHub|
+
 |**Go to https://github.com/pombase/fypo/pulls**  |there should be a message "$branch had recent pushes" |
 |Click "Compare & pull request" | Comments optional|
 |Click "Create pull request" | (button under text box) Wait for CI checks to pass|
 |Click "Squash & merge", then "Confirm squash & merge" | Wait for CI checks to pass|
-| Click "Delete branch"| - |
-|**Return to your command line (server)**| - |
-|% git checkout master | switch to master branch |
-|% git branch -D $branch | e.g. git branch -D fypo-release-2021-09-16 |
-| **Go to https://github.com/pombase/fypo/releases/new** | - |
+|Click "Delete branch"| (deleting Git Hubs copy of the branch) |
+
+
+|**Return to your command line **| - |
+|% git checkout master | switch to master branch (local copy) master=default main branch|
+|% git pull| (local copy now same as GitHub) |
+|% git branch -D $branch | e.g. git branch -D fypo-release-2021-09-16 (deletes local copy of branch)| 
+
+| **Go to https://github.com/pombase/fypo/releases/new** | (GitHub to make public release) |
 | Code -> Releases (right-hand panel) -> "Draft a new release" (button on right, near top) | - |
-|Click "Choose a tag", type vyyyy-mm-dd click "Create new tag" (appears below the text box) | - |
-|Add: Release title | (comments optional) |
+| Click "Choose a tag", type vyyyy-mm-dd click "Create new tag" (appears below the text box) | - |
+| Add: Release title | (comments optional) |
 | Click "Publish release"  |(button near the bottom)|
-|**Return to your command line (server)**| - |
-|% git pull|
+
 |**Return to your command line (local)**| - |
 |% git pull|
+
+
+
+| % git push origin master | 
+
+| **LOG ONTO OLIVER1** | - |
+| % cd your/path/to/pombase-git/fypo/ | - |
+| % git pull| - |
+|% ~cd ../..~ | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
+
+
+
+
 
 ## Troubleshooting
 
