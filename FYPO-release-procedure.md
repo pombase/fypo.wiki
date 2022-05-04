@@ -206,7 +206,7 @@ Fix problems in protege and re ru
 |Click "Create pull request" | (button under text box) Wait for CI checks to pass|
 |Click "Squash & merge", then "Confirm squash & merge" | Wait for CI checks to pass|
 |Click "Delete branch"| (deleting Git Hubs copy of the branch) |
-|**Return to your command line **| - |
+|**Return to your command line**| - |
 |% git checkout master | switch to master branch (local copy) master=default main branch|
 |% git pull| (local copy now same as GitHub) |
 |% git branch -D $branch | e.g. git branch -D fypo-release-2021-09-16 (deletes local copy of branch)| 
