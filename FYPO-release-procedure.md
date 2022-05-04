@@ -181,9 +181,8 @@ growth phase'))))
 |  cd pombase-fypo/
 |  % git pull | -  |
 |  % git checkout -b [fypo-release-yyyy-mm-1dd]	| creates a branch (creates and switches to temporary scratch space for editing and releasing)|
-|  % git branch |  Reports current branch  |
-| - | - |
-| Make edits in protege |
+|  % git branch |  Reports current branch |
+| **Make edits in protege** |
 | % cd src/ontology | -  |
 | % git add fypo-edit.obo | - |
 | % git commit -m 'commit message' fypo-edit.obo | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
