@@ -191,7 +191,7 @@ growth phase'))))
 | % sh run.sh make fix_quality_issue -B | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
 | % sh run.sh make clear_obsoletes -B | only if anything has just gone obsolete|
 | **make release** | - |
-|  % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B =report all problems
+|  % sh run.sh make prepare_release -B	| runs release (takes a while) (minus B =report all problems)<br>Docker might run out of memory. The following settings work in Val's computer in reasonable time:<br><img width="792" alt="Screenshot 2022-06-22 at 10 19 02" src="https://user-images.githubusercontent.com/22526102/174980057-e3f51771-cbc0-4897-ba85-df404508201d.png">
 | **If ODK fails**| -|
 Fix problems in protege and re ru
 |**OR**| - |
