@@ -263,6 +263,14 @@ Select the correct part and delete everything else including the markers
 git reset --hard origin/master
 Restart release with a new branch name
 
+* This error was solved by updating docker
+```
+Makefile:171: warning: ignoring old recipe for target 'prepare_release'
+robot --catalog catalog-v001.xml merge -i fypo-edit.obo template --template ../templates/bulk_synonyms.tsv --output ../templates/bulk_synonyms.owl
+make: robot: Operation not permitted
+make: *** [fypo.Makefile:65: ../templates/bulk_synonyms.owl] Error 127
+```
+
 
 ### GO Term obsoletions
 To check external ontology term usage (useful when GO makes terms obsolete)
