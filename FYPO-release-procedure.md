@@ -270,7 +270,7 @@ robot --catalog catalog-v001.xml merge -i fypo-edit.obo template --template ../t
 make: robot: Operation not permitted
 make: *** [fypo.Makefile:65: ../templates/bulk_synonyms.owl] Error 127
 ```
-
+* Error 18 with `curl`. This is because does not manage to download one of the files. This happenned with chebi file before when downloading from EBI. You can wait and try another day after few unsuccessful attempts.
 
 ### GO Term obsoletions
 To check external ontology term usage (useful when GO makes terms obsolete)
