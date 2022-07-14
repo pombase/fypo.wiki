@@ -45,7 +45,7 @@ PATO_0001162
 * Make ssh key and tell GitHub about it
 * ODK
 * git clone git@github.com:pombase/fypo.git 
-     * Edit this file: pombase-git/fypo/src/ontology/fypo-edit.obo
+     * Edit this file: pombase-git/fypo/src/ontology/fypo-edit.owl
 
 
 ## Ontology Development Kit (ODK)
@@ -83,7 +83,7 @@ Git pull
 
 ## FYPO editing in Protege
 
-* Load the ontology [Open recent, or browse fypo/src/ontology/fypo-edit.obo]
+* Load the ontology [Open recent, or browse fypo/src/ontology/fypo-edit.owl]
 
 ###  Configuration
 
@@ -184,8 +184,9 @@ growth phase'))))
 |  % git branch |  Reports current branch |
 | **Make edits in protege** |
 | % cd src/ontology | -  |
-| % git add fypo-edit.obo | - |
-| % git commit -m 'commit message' fypo-edit.obo | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
+| % sh run.sh make normalise_xsd_string | This was introduced in #4191 and may be unnecessary in the future. When saving the file in protege, some strings in the dbxref will be randomly switched from "" to ""xsd:string. This does not change the ontology, but messes up the git diff, so it's better to run this so that only the 'real' changes are shown in git diff. See https://github.com/obophenotype/cell-ontology/blob/master/docs/Fixing_xsdstring_diffs.md |
+| % git add fypo-edit.owl | - |
+| % git commit -m 'commit message' fypo-edit.owl | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
 | - | - |
 | % sh run.sh make synonyms -B  | adds synonyms from .tsv file  |
 | % sh run.sh make fix_quality_issue -B | don't have to do this every time, but it fixes BFO:quality to PATO:quality, so do it every so often (especially if you've added "normal" or "abnormal" terms)|
@@ -266,7 +267,7 @@ Restart release with a new branch name
 * This error was solved by updating docker
 ```
 Makefile:171: warning: ignoring old recipe for target 'prepare_release'
-robot --catalog catalog-v001.xml merge -i fypo-edit.obo template --template ../templates/bulk_synonyms.tsv --output ../templates/bulk_synonyms.owl
+robot --catalog catalog-v001.xml merge -i fypo-edit.owl template --template ../templates/bulk_synonyms.tsv --output ../templates/bulk_synonyms.owl
 make: robot: Operation not permitted
 make: *** [fypo.Makefile:65: ../templates/bulk_synonyms.owl] Error 127
 ```
@@ -274,7 +275,7 @@ make: *** [fypo.Makefile:65: ../templates/bulk_synonyms.owl] Error 127
 
 ### GO Term obsoletions
 To check external ontology term usage (useful when GO makes terms obsolete)
-* open fypo-edit.obo in Protege
+* open fypo-edit.owl in Protege
 * 	search for term of interest
 * 	check "usage" tab for the searched-for term itself to see any terms that use it in logical defs
 * 	can also inspect any FYPO terms that happen to match the term search
@@ -299,9 +300,9 @@ git status
 
 git diff
 git status
-git restore src/ontology/fypo-edit.obo
+git restore src/ontology/fypo-edit.owl
 git status
-grep FYPO:0007009 src/ontology/fypo-edit.obo (check)
+grep FYPO:0007009 src/ontology/fypo-edit.owl (check)
 git checkout master
 git pull
 tail fyeco.obo 
