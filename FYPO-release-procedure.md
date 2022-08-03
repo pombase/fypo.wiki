@@ -153,6 +153,10 @@ abnormal", e.g.
 growth phase'))))
 ```
 
+### Small things
+
+* Escaping `'` characters in logical definitions: When a GO term contains `'` in its name (e.g. `RNA-directed 5'-3' RNA polymerase activity`), when you enter it in the logical definition window (even if you auto-complete with tab), Protege won't let you accept because you have introduced extra quotes. You can escape them with `\`. As in Protegé 5.5, the `\` characters will show up in the logical definition, and when hovering over the term in the logical definition, you won't be able to click on it and be redirected to the right go term. However, when you save the relationship is saved correctly. You can double-check by going to the `fypo-edit.owl` file and seeing that the GO-term (or any term) is mentioned in a relationship.
+
 
 ## FYPO release,step-by-step
 
