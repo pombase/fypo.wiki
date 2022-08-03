@@ -58,8 +58,12 @@ PATO_0001162
 
 * cd `src/ontology/imports`
 * Edit chebi_terms.txt (or other txt file to add IDs)
-* sh run.sh make imports/chebi_import.owl. This script changes imports/chebi_import.owl
+* `cd ..` go back to `src/ontology`
+* `sh run.sh make imports/chebi_import.owl`. This script changes imports/chebi_import.owl
 * Commit if wanted.
+  * `git add imports/go_import.owl`
+  * `git add imports/go_terms.txt`
+  * `git commit -m "whatever"`
 
 ## FYPO editing in Protege
 
