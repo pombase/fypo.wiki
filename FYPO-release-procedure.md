@@ -95,6 +95,12 @@ Ontology Prefix FYPO_
 (Should read start ID from ontology)
 (Start might depend on my ID range - important for GO)
 
+This is how the settings should look:
+
+<img width="1440" alt="settings1" src="https://user-images.githubusercontent.com/22526102/204554717-32413298-b1e7-4681-b28f-eb2219a118c7.png">
+<img width="1440" alt="settings2" src="https://user-images.githubusercontent.com/22526102/204554735-7094cf78-16ba-460f-8070-8fbdd2dcb981.png">
+
+
 
 ##  Editing 
 
