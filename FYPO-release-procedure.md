@@ -180,7 +180,7 @@ growth phase'))))
 |  % git branch |  Reports current branch |
 | **Make edits in protege** |
 | % cd src/ontology | -  |
-| % sh run.sh make normalise_xsd_string | This was introduced in #4191 and may be unnecessary in the future. When saving the file in protege, some strings in the dbxref will be randomly switched from "" to ""xsd:string. This does not change the ontology, but messes up the git diff, so it's better to run this so that only the 'real' changes are shown in git diff. See https://github.com/obophenotype/cell-ontology/blob/master/docs/Fixing_xsdstring_diffs.md |
+| % sh run.sh make normalise_xsd_string | This was introduced in #4191 and may be unnecessary in the future. When saving the file in protege, some strings in the dbxref will be randomly switched from "" to ""xsd:string. This does not change the ontology, but messes up the git diff, so it's better to run this so that only the 'real' changes are shown in git diff. See [this post](https://github.com/obophenotype/cell-ontology/blob/master/docs/Fixing_xsdstring_diffs.md). For more comprehensive diffs see [this](#more-comprehensive-divs)|
 | % git add fypo-edit.owl | - |
 | % git commit -m 'commit message' fypo-edit.owl | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
 | - | - |
@@ -322,3 +322,19 @@ If another file becomes too big in the future (you can't push that file to githu
 * "uncommit" the file that becomes too big (google git reset `git reset`)
 * then remove it from the git repository (`git rm the-file`). This will delete the file, so keep a copy of it elsewhere to paste it again in the repo.
 * then add the file to .gitignore so it's no longer tracked by git.
+
+### More comprehensive diffs
+
+> **NOTE:** you need Docker installed to run this
+
+More comprehensive diffs can be generated using [robot](https://robot.obolibrary.org/). These show the differences between ontologies in a human-readable way instead of just displaying the changes in text files. To do that, go to the folder `comprehensive_diff` in the root folder of the project and run:
+
+```
+sh make_comprehensive_diff.sh
+```
+This will create two folders that are excluded from git:
+
+* `fypo-edit-old.owl` (`fypo-edit.owl` prior to the changes)
+* `editdiff.html`: html file with the comprehensive diff
+
+This downloads a docker image, so the first time you run it it may be slow, but subsequent calls should be faster (although the diff itself can take a couple of minutes).
