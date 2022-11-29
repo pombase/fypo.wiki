@@ -337,4 +337,6 @@ This will create two folders that are excluded from git:
 * `fypo-edit-old.owl` (`fypo-edit.owl` prior to the changes)
 * `editdiff.html`: html file with the comprehensive diff
 
+Just open `editdiff.html` in your browser, and you should see the diff.
+
 This downloads a docker image, so the first time you run it it may be slow, but subsequent calls should be faster (although the diff itself can take a couple of minutes).
