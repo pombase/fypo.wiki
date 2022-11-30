@@ -192,6 +192,7 @@ growth phase'))))
 | **If ODK fails**| -|
 Fix problems in protege and re ru
 |**OR**| - |
+| % sh run.sh make normalise_xsd_string | Yes, again! |
 |% cd ../..| - |
 |% git status| Shows changed files|
 |% git add .  | - |
