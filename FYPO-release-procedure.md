@@ -181,6 +181,7 @@ growth phase'))))
 | **Make edits in protege** |
 | % cd src/ontology | -  |
 | % sh run.sh make normalise_xsd_string | This was introduced in #4191 and may be unnecessary in the future. When saving the file in protege, some strings in the dbxref will be randomly switched from "" to ""xsd:string. This does not change the ontology, but messes up the git diff, so it's better to run this so that only the 'real' changes are shown in git diff. See [this post](https://github.com/obophenotype/cell-ontology/blob/master/docs/Fixing_xsdstring_diffs.md). For more comprehensive diffs see [this](#more-comprehensive-diffs)|
+|`robot --catalog catalog-v001.xml report -i fypo-edit.owl -l true  --fail-on None --base-iri http://purl.obolibrary.org/obo/FYPO_ --base-iri http://purl.obolibrary.org/obo/fypo --print 5 -o tmp/tmp-report.tsv`| (Optional, needs [robot](https://robot.obolibrary.org/) installed and accessible by your terminal). This is run by the CI pipeline, but you can run locally as well before committing, will generate a file `tmp/tmp-report.tsv` with errors in the ontology|
 | % git add fypo-edit.owl | - |
 | % git commit -m 'commit message' fypo-edit.owl | "closes #123; closes #124;" will link the commit to, and automagically close, the ticket(s) |
 | - | - |
