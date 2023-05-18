@@ -1,7 +1,6 @@
 To run one of the actions that can be triggered by a user:
 
-![](images/video.mov)
-
+https://github.com/pombase/fypo/assets/22526102/d8325ac5-07c4-4884-b6ec-760f96e0cba8
 
 ## Refresh-imports
 
