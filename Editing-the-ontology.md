@@ -12,6 +12,7 @@ There is a [full tutorial](https://oboacademy.github.io/obook/lesson/contributin
 * Open it in Protege the file you have to edit: `src/ontology/fypo-edit.owl`.
 * Make your edits in Protege, and save the file. More on this on [Basic Editing](#basic-editing).
 * Inside the directory `src/ontology` run `sh run.sh make normalise_xsd_string`. More info on this [below](#why-run-normalise_xsd_string).
+* Check that the diffs make sense. A good way to do this is to use [Github Desktop](https://desktop.github.com/), to see the changes in the owl source code. Alternatively you can use the command line tool robot to produce more comprehensive diffs, see [this section](#more-comprehensive-diffs).
 * Commit your changes and push to the branch you just created. In the commit message, include the issue number preceded by `#`. Assuming you are in `src/ontology` directory:
     ```bash
     git add fypo-edit.owl
@@ -30,7 +31,6 @@ There is a [full tutorial](https://oboacademy.github.io/obook/lesson/contributin
   git pull origin master
   git branch -D issue_123
   ```
-
 
 ### Basic Editing
 
@@ -83,3 +83,21 @@ growth phase'))))
 
 When saving the file in protege, some strings in the dbxref will be randomly switched from "" to ""xsd:string. This does not change the ontology, but messes up the git diff, so it's better to run this so that only the 'real' changes are shown in git diff. See [this post](https://github.com/obophenotype/cell-ontology/blob/master/docs/Fixing_xsdstring_diffs.md). For more comprehensive diffs see [this](#more-comprehensive-diffs)|
 
+
+## More comprehensive diffs
+
+> **NOTE:** you need Docker installed to run this
+
+More comprehensive diffs can be generated using [robot](https://robot.obolibrary.org/). These show the differences between ontologies in a human-readable way instead of just displaying the changes in text files. To do that, go to the folder `comprehensive_diff` in the root folder of the project and run:
+
+```
+sh make_comprehensive_diff.sh
+```
+This will create two folders that are excluded from git:
+
+* `fypo-edit-old.owl` (`fypo-edit.owl` prior to the changes)
+* `editdiff.html`: html file with the comprehensive diff
+
+Just open `editdiff.html` in your browser, and you should see the diff.
+
+This downloads a docker image, so the first time you run it it may be slow, but subsequent calls should be faster (although the diff itself can take a couple of minutes).
