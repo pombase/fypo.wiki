@@ -4,7 +4,7 @@ There is a [full tutorial](https://oboacademy.github.io/obook/lesson/contributin
 > **NOTE:** If you are going to use a term from another ontology in a logical definition that is not included in any of the `.txt` files in `src/ontology/imports` (e.g. if you need a GO term that is not in `src/ontology/imports/go_terms.txt`) you will have to run a GitHub action **before doing any editing**. See [refresh imports action](https://github.com/pombase/fypo/wiki/GitHub-actions#refresh-imports).
 
 * Create a new issue in the fypo repository that describes the change you want to make.
-* In your local copy of the repository: 
+* In your local copy of the repository:
   * Make sure you are on the `master` branch: `git branch`
     * If not, `git checkout master`
   * Make sure you have the latest version: `git pull origin master`

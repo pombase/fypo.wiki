@@ -59,9 +59,6 @@ Fix problems in protege and re ru
 |% ~cd ../..~ | Back to root (not necessary, IIRC this is only required if your entire release pipeline is on the same machine?) | 
 
 
-
-
-
 ## Troubleshooting
 
 ### Viewing CI checks (if a push request fails)
