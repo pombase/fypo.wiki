@@ -27,5 +27,5 @@ This action has to be triggered by a user and updates the local import files if:
 
 If you need external terms for logical definitions that are not included in the `.txt` files in `src/ontology/imports`, for instance, a GO term that is not in `src/ontology/imports/go_terms.txt`, follow the same steps as in [editing the ontology](https://github.com/pombase/fypo/wiki/Editing-the-ontology), but instead of editing in Protege and running `normalise_xsd_string`, add the terms to the adequate text file.
 
-After you have merged your pull request into master adding the terms to the .txt files, run the "Refresh imports" action on master. This will take around 40 mins and make a new pull request with the updated imports. Wait for the CI checks to pass on that branch, and you can merge. Then pull the updated master branch to your local repository, and edit normally.
+After you have merged your pull request into master adding the terms to the .txt files, run the "Refresh imports" action on your branch. This will take around 40 mins and make a new pull request into your branch with the updated imports. Wait for the CI checks to pass on the new branch created by the action, and then merge into your own branch. Pull the changes locally, and the terms should be available in protege.
 
