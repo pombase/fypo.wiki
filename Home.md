@@ -6,4 +6,6 @@ To get started, see:
 * [Editing the ontology](https://github.com/pombase/fypo/wiki/Editing-the-ontology)
 * [FYPO release procedure](https://github.com/pombase/fypo/wiki/FYPO-release-procedure)
 
-https://oboacademy.github.io/obook/howto/odk-update/
+Things to keep an eye on:
+
+* Remember to periodically to [update to latest odk version](https://oboacademy.github.io/obook/howto/odk-update/).
