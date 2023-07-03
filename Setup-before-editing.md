@@ -18,6 +18,9 @@ Because there can be several editors of the ontology, everyone gets a range of I
 
 This is explained in the obook [switching ontologies](https://oboacademy.github.io/obook/howto/switching-ontologies/) and [setting id ranges](https://oboacademy.github.io/obook/howto/idrange/) tutorials. A brief summary is given below.
 
+<details>
+  <summary>Obsoleted setting of ranges in Protégé</summary>
+
 You should indicate your idrange in the file [`src/ontology/fypo-idranges.owl`](https://github.com/pombase/fypo/blob/master/src/ontology/fypo-idranges.owl)
 
 In Protege go to `Protege > Preference` (in Mac) or `File > Preferences` (in Windows -I think-). Go to the tab `New entities` and set:
@@ -40,4 +43,6 @@ You can also set the following in the "renderer" tab:
 
 <img width="1440" alt="settings2" src="https://user-images.githubusercontent.com/22526102/204554735-7094cf78-16ba-460f-8070-8fbdd2dcb981.png">
 
-More important Protege configuration can be found in the section ["setting preferences for user details"](https://oboacademy.github.io/obook/lesson/contributing-to-obo-ontologies/#setting-preferences-for-user-details) and next sections from OBO tutorials. These settings make it so that protege marks you as an author of every term you add, otherwise you have to do this manually.
+</details>
+
+More important Protege configuration can be found in the section ["setting preferences for user details"](https://oboacademy.github.io/obook/lesson/contributing-to-obo-ontologies/#setting-preferences-for-user-details) and next sections from OBO tutorials. These settings make it so that protege marks you as an author of every term you add, otherwise you have to do this manually. If your user name in Protege matches the name in the `fypo-idranges.owl` file, your id range will be picked up directly from the file. Otherwise, Protege will ask you to pick up a user from the list.

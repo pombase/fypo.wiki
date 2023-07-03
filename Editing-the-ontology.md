@@ -11,7 +11,7 @@ There is a [full tutorial](https://oboacademy.github.io/obook/lesson/contributin
   * Create a new branch with the number of your issue e.g. 123: `git checkout -b issue_123`
 * Open it in Protege the file you have to edit: `src/ontology/fypo-edit.owl`.
 * Make your edits in Protege, and save the file. More on this on [Basic Editing](#basic-editing).
-* Inside the directory `src/ontology` run `sh run.sh make normalise_xsd_string`. More info on this [below](#why-run-normalise_xsd_string).
+<!-- * Inside the directory `src/ontology` run `sh run.sh make normalise_xsd_string`. More info on this [below](#why-run-normalise_xsd_string). -->
 * Check that the diffs make sense. A good way to do this is to use [Github Desktop](https://desktop.github.com/), to see the changes in the owl source code. Alternatively you can use the command line tool robot to produce more comprehensive diffs, see [this section](#more-comprehensive-diffs).
 * Commit your changes and push to the branch you just created. In the commit message, include the issue number preceded by `#`. Assuming you are in `src/ontology` directory:
     ```bash
@@ -79,9 +79,9 @@ growth phase'))))
 * Escaping `'` characters in logical definitions: When a GO term contains `'` in its name (e.g. `RNA-directed 5'-3' RNA polymerase activity`), when you enter it in the logical definition window (even if you auto-complete with tab), Protege won't let you accept because you have introduced extra quotes. You can escape them with `\`. As in Protegé 5.5, the `\` characters will show up in the logical definition, and when hovering over the term in the logical definition, you won't be able to click on it and be redirected to the right go term. However, when you save the relationship is saved correctly. You can double-check by going to the `fypo-edit.owl` file and seeing that the GO-term (or any term) is mentioned in a relationship.
 
 
-## Why run normalise_xsd_string
+<!-- ## Why run normalise_xsd_string
 
-When saving the file in protege, some strings in the dbxref will be randomly switched from "" to ""xsd:string. This does not change the ontology, but messes up the git diff, so it's better to run this so that only the 'real' changes are shown in git diff. See [this post](https://github.com/obophenotype/cell-ontology/blob/master/docs/Fixing_xsdstring_diffs.md). For more comprehensive diffs see [this](#more-comprehensive-diffs)|
+When saving the file in protege, some strings in the dbxref will be randomly switched from "" to ""xsd:string. This does not change the ontology, but messes up the git diff, so it's better to run this so that only the 'real' changes are shown in git diff. See [this post](https://github.com/obophenotype/cell-ontology/blob/master/docs/Fixing_xsdstring_diffs.md). For more comprehensive diffs see [this](#more-comprehensive-diffs)| -->
 
 
 ## More comprehensive diffs
